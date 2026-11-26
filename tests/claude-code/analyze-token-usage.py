@@ -9,6 +9,8 @@ import sys
 from pathlib import Path
 from collections import defaultdict
 
+import utils.transport
+import utils.session
 def analyze_main_session(filepath):
     """Analyze a session file and return token usage broken down by agent."""
     main_usage = {
